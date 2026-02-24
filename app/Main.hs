@@ -13,8 +13,7 @@ import Data.List.Split (splitOn)
 import Data.Maybe (mapMaybe)
 import Data.Ord (comparing)
 
---------------------------------------------------------------------------------
--- Config / shared helpers
+
 
 entropyFile :: FilePath
 entropyFile = "entropy.txt"
@@ -28,8 +27,6 @@ minCount = 50
 log2 :: Double -> Double
 log2 = logBase 2
 
---------------------------------------------------------------------------------
--- Part I: PREPARE (enwiki -> entropy.txt)
 
 parseLine :: String -> Maybe (String, Int)
 parseLine s =
